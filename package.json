@@ -1,0 +1,14 @@
+{
+  "name": "gitops-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny Express app for Kubernetes and Argo CD GitOps practice, based on the Node.js/Express style of WatchStore.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
